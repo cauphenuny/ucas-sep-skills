@@ -4,13 +4,7 @@ Use this reference after the `ucas-sep` skill triggers and the task involves log
 
 ## Chrome DevTools
 
-If DevTools tools are not visible, call:
-
-```text
-tool_search query: chrome devtools
-```
-
-Use the exposed tools to list/select/open pages, inspect accessibility snapshots, monitor network requests, and read console messages. SEP frequently opens new tabs and cross-domain systems, so call `list_pages` after opening subsystem links.
+Use Chrome DevTools browser-automation tools to list/select/open pages, inspect accessibility snapshots, monitor network requests, and read console messages. SEP frequently opens new tabs and cross-domain systems, so inspect the page list after opening subsystem links.
 
 ## Login Facts
 

@@ -1,6 +1,6 @@
 ---
 name: ucas-sep
-description: Automate and inspect sep.ucas.ac.cn, the UCAS SEP portal, with Chrome DevTools. Use when the user asks Codex to open SEP, wait for login, navigate SEP common systems or business menus, enter course selection, use the real course site/mooc.ucas.edu.cn, access literature download resources, inspect grades/courses/credits/student-status modules, troubleshoot SEP redirects/SSO, or safely operate UCAS academic-service pages.
+description: Automate and inspect sep.ucas.ac.cn, the UCAS SEP portal, with Chrome DevTools. Use when the user asks to open SEP, wait for login, navigate SEP common systems or business menus, enter course selection, use the real course site/mooc.ucas.edu.cn, access literature download resources, inspect grades/courses/credits/student-status modules, troubleshoot SEP redirects/SSO, or safely operate UCAS academic-service pages.
 ---
 
 # SEP UCAS DevTools
@@ -9,10 +9,10 @@ Use Chrome DevTools browser automation for SEP. SEP is an authenticated official
 
 ## Tooling
 
-- If Chrome DevTools tools are not visible, call `tool_search` with `chrome devtools`.
+- Ensure Chrome DevTools browser-automation tools are available before operating authenticated SEP pages.
 - Use browser/page tools for authenticated SEP work. Use raw HTTP only for public login-page inspection or for reading already-captured network responses.
 - Keep the browser visible when the user needs to type credentials, captcha, SMS, QR, or identity verification.
-- Do not use the in-app Browser skill for SEP unless the user explicitly asks for that surface; this skill was built from Chrome DevTools behavior.
+- Use Chrome DevTools for SEP unless the user explicitly asks for another browser surface; this skill was built from Chrome DevTools behavior.
 
 ## Login
 

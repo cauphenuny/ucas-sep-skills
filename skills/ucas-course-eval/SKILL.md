@@ -29,7 +29,7 @@ Ask once before filling if the user has not already provided:
 
 ## Entry And Course Discovery
 
-1. Use `$ucas-sep` or Chrome DevTools to authenticate into SEP.
+1. Use the `ucas-sep` workflow or Chrome DevTools to authenticate into SEP.
 2. Open the stable SEP first hop: `https://sep.ucas.ac.cn/portal/site/453/2167`.
 3. Wait for final origin `https://bkkcpj.ucas.ac.cn/#/dashboard`.
 4. Open `https://bkkcpj.ucas.ac.cn/#/myCoursePoll/page`.

@@ -1,6 +1,6 @@
 # UCAS Course Evaluation Playbook
 
-Use this reference after `$ucas-course-eval` triggers and before filling questionnaires. The goal is to operate the UCAS course-evaluation UI safely while adapting to the questionnaire currently shown. Do not route by poll id or maintain fixed questionnaire templates.
+Use this reference after the `ucas-course-eval` workflow triggers and before filling questionnaires. The goal is to operate the UCAS course-evaluation UI safely while adapting to the questionnaire currently shown. Do not route by poll id or maintain fixed questionnaire templates.
 
 ## System Routes And APIs
 

@@ -4,7 +4,7 @@
 
 ## 依赖项
 
-- [Chrome DevTools](https://github.com/ChromeDevTools/chrome-devtools-mcp)
+- [Chrome DevTools MCP](https://github.com/ChromeDevTools/chrome-devtools-mcp)
 - (optional) [CNKI skills](https://github.com/cookjohn/cnki-skills)
 
 ## 安装
