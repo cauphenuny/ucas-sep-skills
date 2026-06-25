@@ -1,0 +1,4 @@
+interface:
+  display_name: "UCAS Course Evaluation"
+  short_description: "Batch-fill UCAS course evaluations safely"
+  default_prompt: "Use $ucas-course-eval to find the current term's unfilled UCAS course evaluations, collect course scope and teaching-assistant info, then batch fill or submit them."

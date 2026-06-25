@@ -1,0 +1,4 @@
+interface:
+  display_name: "UCAS SEP"
+  short_description: "Navigate SEP and UCAS subsystems safely"
+  default_prompt: "Use $ucas-sep to navigate SEP common systems and UCAS subsystem pages safely."
